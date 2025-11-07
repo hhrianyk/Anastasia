@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="uk">
+    <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta name="author" content="Prisoner" />
+        <meta name="description" content="Контактна інформація Prisoner Code" />
+        <meta name="keywords" content="IT, PC, контакти, веб-розробка" />
+        <meta name="color-scheme" content="light"/>
+ 
+        <title>Контакти | Prisoner Coder</title>
+        <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    </head>
+
+    <body>
+    <header class="header">
+        <div class="container">
+            <div class="header__inner">
+                <a href="{{ url_for('index') }}" class="header__logo">
+                    <i class="fas fa-code"></i> Prisoner Code
+                </a>
+                <nav class="nav">
+                    <a class="nav__link active" href="{{ url_for('index') }}">
+                        <i class="fas fa-home"></i> Головна
+                    </a>
+                    <a class="nav__link" href="{{ url_for('Products') }}">
+                        <i class="fas fa-shopping-bag"></i> Товари
+                    </a>
+                    <a class="nav__link" href="{{ url_for('Basket') }}">
+                        <i class="fas fa-shopping-cart"></i> Корзина
+                        <span class="cart-counter">0</span>
+                    </a>
+                    <a class="nav__link" href="{{ url_for('Contacts') }}">
+                        <i class="fas fa-envelope"></i> Контакти
+                    </a>
+                </nav>
+                <div class="header__actions">
+                    <a href="http://t.me/WaltrWh1te" class="btn btn--contact" target="_blank" title="Написати в Telegram">
+                        <i class="fab fa-telegram"></i> Зв'язатися
+                    </a>
+                    
+                </div>
+            </div>
+        </div>
+    </header>
+
+        <section class="section contact-section">
+            <div class="container">
+                <h2 class="section-title">Зв'яжіться з нами</h2>
+                <p class="section-subtitle">Ми завжди раді новим знайомствам та співпраці</p>
+                
+                <div class="contact-grid">
+                    <div class="contact-card">
+                        <div class="contact-icon">
+                            <i class="fab fa-telegram"></i>
+                        </div>
+                        <h3 class="contact-platform">Telegram</h3>
+                        <a href="http://t.me/WaltrWh1te" class="contact-link" target="_blank">@WaltrWh1te</a>
+                        <p class="contact-description">Найшвидший спосіб зв'язку. Відповідаємо протягом години</p>
+                    </div>
+                    
+                    <div class="contact-card">
+                        <div class="contact-icon">
+                            <i class="fab fa-instagram"></i>
+                        </div>
+                        <h3 class="contact-platform">Instagram</h3>
+                        <a href="#" class="contact-link coming-soon" target="_blank">@prisoner_code</a>
+                        <p class="contact-description">Наші роботи та останні проекти</p>
+                    </div>
+                    
+                    <div class="contact-card">
+                        <div class="contact-icon">
+                            <i class="fab fa-tiktok"></i>
+                        </div>
+                        <h3 class="contact-platform">TikTok</h3>
+                        <a href="#" class="contact-link coming-soon" target="_blank">@prisoner_code</a>
+                        <p class="contact-description">Корисні поради та лайфхаки з програмування</p>
+                    </div>
+                </div>
+                
+                <div class="contact-form">
+                    <h3 class="form-title">Написати нам</h3>
+                    <form action="#" method="POST">
+                        <div class="form-group">
+                            <input type="text" name="name" placeholder="Ваше ім'я" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" name="email" placeholder="Ваш Email" required>
+                        </div>
+                        <div class="form-group">
+                            <textarea name="message" placeholder="Ваше повідомлення" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="btn submit-btn">Надіслати</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <footer class="footer">
+            <div class="container">
+                <div class="footer-content">
+                    <div class="footer-logo">Prisoner Code</div>
+                    <div class="footer-links">
+                        <a href="{{ url_for('index') }}" class="footer-link">Головна</a>
+                        <a href="#" class="footer-link">Товари</a>
+                        <a href="{{ url_for('Basket') }}" class="footer-link">Корзина</a>
+                        <a href="{{ url_for('Contacts') }}" class="footer-link">Контакти</a>
+                    </div>
+                    <div class="footer-social">
+                        <a href="http://t.me/WaltrWh1te" class="social-icon" target="_blank"><i class="fab fa-telegram"></i></a>
+                        <a href="#" class="social-icon coming-soon" target="_blank"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-icon coming-soon" target="_blank"><i class="fab fa-tiktok"></i></a>
+                    </div>
+                    <div class="footer-copyright">© 2025 Prisoner Code. Всі права захищені.</div>
+                </div>
+            </div>
+        </footer>
+    </body>
+</html>

@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta name="author" content="Prisoner" />
+        <meta name="description" content="Готові рішення для вашого бізнесу" />
+        <meta name="keywords" content="IT, PC, веб-сайти, розробка" />
+        <meta name="color-scheme" content="light"/>
+ 
+        <title>Prisoner Coder</title>
+        <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+    </head>
+
+    <body>
+    <header class="header">
+        <div class="container">
+            <div class="header__inner">
+                <a href="{{ url_for('index') }}" class="header__logo">
+                    <i class="fas fa-code"></i> Prisoner Code
+                </a>
+                <nav class="nav">
+                    <a class="nav__link active" href="{{ url_for('index') }}">
+                        <i class="fas fa-home"></i> Головна
+                    </a>
+                    <a class="nav__link" href="{{ url_for('Products') }}">
+                        <i class="fas fa-shopping-bag"></i> Товари
+                    </a>
+                    <a class="nav__link" href="{{ url_for('Basket') }}">
+                        <i class="fas fa-shopping-cart"></i> Корзина
+                        <span class="cart-counter">0</span>
+                    </a>
+                    <a class="nav__link" href="{{ url_for('Contacts') }}">
+                        <i class="fas fa-envelope"></i> Контакти
+                    </a>
+                </nav>
+                <div class="header__actions">
+                    <a href="http://t.me/WaltrWh1te" class="btn btn--contact" target="_blank" title="Написати в Telegram">
+                        <i class="fab fa-telegram"></i> Зв'язатися
+                    </a>
+                    
+                </div>
+            </div>
+        </div>
+    </header>
+
+        <section class="header_title">
+            <div class="container">
+                <h1 class="header_h1"><p class="header_p">Готові рішення – за один клік</p></h1>
+                <a class="btn" href="#">Переглянути товари</a> 
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container">
+                <div class="section_header">
+                    <h3 class="section_text">Популярні товари</h3>
+                </div>
+                
+                <div class="catalog-container">
+                    <article class="card">
+                        <div class="card-content">
+                            <img src="{{ url_for('static', filename='Image/magazin.png') }}" alt="Інтернет магазин" class="cart_img">
+                            <h2 class="card_name">Інтернет магазин</h2>
+                            <h6 class="card_description">Сайт купівель, підстроюється під вас і вашу тематику</h6>
+                            <p class="card_price">99<span class="card_currency">$</span></p>
+                            <button class="card_btn">Додати в кошик</button>
+                        </div>
+                    </article>
+
+                    <article class="card">
+                        <div class="card-content">
+                            <img src="{{ url_for('static', filename='Image/restoran.png') }}" alt="Ресторан" class="cart_img">
+                            <h2 class="card_name">Ресторан</h2>
+                            <h6 class="card_description">Сайт який дозволяє людям бронювати місця завчасно</h6>
+                            <p class="card_price">129<span class="card_currency">$</span></p>
+                            <button class="card_btn">Додати в кошик</button>
+                        </div>
+                    </article>
+
+                    <article class="card">
+                        <div class="card-content">
+                            <img src="{{ url_for('static', filename='Image/poslyg.png') }}" alt="Сайт послуг" class="cart_img">
+                            <h2 class="card_name">Сайт послуг</h2>
+                            <h6 class="card_description">Маленький сайт де люди можуть допомагати один одному</h6>
+                            <p class="card_price">99.9<span class="card_currency">$</span></p>
+                            <button class="card_btn">Додати в кошик</button>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="section2">
+            <div class="container">
+                <div class="section_header">
+                    <div class="feature">
+                        <img src="{{ url_for('static', filename='Image/wall-clock.png') }}" class="icon" alt="Швидко">
+                        <h2 class="feature-title">Швидко</h2>
+                        <p class="feature-description">Миттєва доставка готового коду – не потрібно чекати тижнями. Завантажуй, редагуй і запускай проєкт вже сьогодні.</p>
+                    </div>
+
+                    <div class="feature">
+                        <img src="{{ url_for('static', filename='Image/security.png') }}" class="icon" alt="Надійно">
+                        <h2 class="feature-title">Надійно</h2>
+                        <p class="feature-description">Увесь код перевірено вручну та протестовано. Жодних сюрпризів – ти отримуєш стабільний продукт, готовий до використання.</p>
+                    </div>
+
+                    <div class="feature">
+                        <img src="{{ url_for('static', filename='Image/graph.png') }}" class="icon" alt="Якісно">
+                        <h2 class="feature-title">Якісно</h2>
+                        <p class="feature-description">Ми дотримуємось кращих практик програмування. Чистий, зрозумілий та масштабований код для твоїх сайтів, ботів і сервісів.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <footer class="footer">
+            <div class="container">
+                <div class="footer-content">
+                    <div class="footer-logo">Prisoner Code</div>
+                    <div class="footer-links">
+                        <a href="{{ url_for('index') }}" class="footer-link">Головна</a>
+                        <a href="#" class="footer-link">Товари</a>
+                        <a href="{{ url_for('Basket') }}" class="footer-link">Корзина</a>
+                        <a href="{{ url_for('Contacts') }}" class="footer-link">Контакти</a>
+                    </div>
+                    <div class="footer-copyright">© 2025 Prisoner Code. Всі права захищені.</div>
+                </div>
+            </div>
+        </footer>
+    </body>
+</html>

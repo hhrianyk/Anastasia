@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Prisoner">
+    <meta name="description" content="Каталог товарів Prisoner Code - готові IT рішення">
+    <meta name="keywords" content="IT, вебсайти, телеграм боти, додатки">
+    <title>Prisoner Code - Товари</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="header__inner">
+                <a href="{{ url_for('index') }}" class="header__logo">
+                    <i class="fas fa-code"></i> Prisoner Code
+                </a>
+                <nav class="nav">
+                    <a class="nav__link" href="{{ url_for('index') }}">
+                        <i class="fas fa-home"></i> Головна
+                    </a>
+                    <a class="nav__link active" href="{{ url_for('Products') }}">
+                        <i class="fas fa-shopping-bag"></i> Товари
+                    </a>
+                    <a class="nav__link" href="{{ url_for('Basket') }}">
+                        <i class="fas fa-shopping-cart"></i> Корзина
+                        <span class="cart-counter">0</span>
+                    </a>
+                    <a class="nav__link" href="{{ url_for('Contacts') }}">
+                        <i class="fas fa-envelope"></i> Контакти
+                    </a>
+                </nav>
+                <div class="header__actions">
+                    <a href="https://t.me/WaltrWh1te" class="btn btn--contact" target="_blank" title="Telegram">
+                        <i class="fab fa-telegram"></i> Зв'язатися
+                    </a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="products-hero">
+            <div class="container">
+                <h1>Наші IT рішення</h1>
+                <p>Готові продукти для вашого бізнесу</p>
+                <img src="{{ url_for('static', filename='images/hero-products.png') }}" alt="IT рішення" class="hero-image">
+            </div>
+        </section>
+
+        <section class="products-section">
+            <div class="container">
+                <div class="products-filter">
+                    <button class="filter-btn active" data-filter="all">Всі товари</button>
+                    <button class="filter-btn" data-filter="website">Вебсайти</button>
+                    <button class="filter-btn" data-filter="bot">Телеграм боти</button>
+                    <button class="filter-btn" data-filter="app">Додатки</button>
+                </div>
+
+                <div class="products-grid">
+                    <!-- Вебсайти -->
+                    <div class="product-card" data-category="website">
+                        <div class="product-badge">Топ продаж</div>
+                        <div class="product-image-container">
+                            <img src="{{ url_for('static', filename='images/products/e-shop.jpg') }}" alt="Інтернет магазин" loading="lazy">
+                        </div>
+                        <div class="product-info">
+                            <h3>Інтернет магазин</h3>
+                            <p>Готове рішення для вашого онлайн-бізнесу з корзиною, каталогом товарів та платіжною системою.</p>
+                            <div class="product-rating">
+                                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
+                                <span>24 відгуки</span>
+                            </div>
+                            <div class="product-price">
+                                <span class="price">99$</span>
+                                <span class="old-price">120$</span>
+                            </div>
+                            <button class="product-btn">Додати в кошик</button>
+                        </div>
+                    </div>
+
+                    <!-- Інші товари з аналогічною структурою -->
+                    <div class="product-card" data-category="website">
+                        <div class="product-badge">Новинка</div>
+                        <div class="product-image-container">
+                            <img src="{{ url_for('static', filename='images/products/restaurant.jpg') }}" alt="Сайт ресторану" loading="lazy">
+                        </div>
+                        <div class="product-info">
+                            <h3>Сайт ресторану</h3>
+                            <p>Професійне рішення для ресторанів з системою бронювання столиків.</p>
+                            <div class="product-rating">
+                                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="far fa-star"></i>
+                                <span>18 відгуків</span>
+                            </div>
+                            <div class="product-price">
+                                <span class="price">129$</span>
+                            </div>
+                            <button class="product-btn">Додати в кошик</button>
+                        </div>
+                    </div>
+
+                    <!-- Телеграм боти -->
+                    <div class="product-card" data-category="bot">
+                        <div class="product-image-container">
+                            <img src="{{ url_for('static', filename='images/products/telegram-bot.jpg') }}" alt="Telegram бот" loading="lazy">
+                        </div>
+                        <div class="product-info">
+                            <h3>Telegram бот</h3>
+                            <p>Універсальний бот для автоматизації спільноти та розсилок.</p>
+                            <div class="product-rating">
+                                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
+                                <span>45 відгуків</span>
+                            </div>
+                            <div class="product-price">
+                                <span class="price">79$</span>
+                                <span class="old-price">95$</span>
+                            </div>
+                            <button class="product-btn">Додати в кошик</button>
+                        </div>
+                    </div>
+
+                    <!-- Додатки -->
+                    <div class="product-card" data-category="app">
+                        <div class="product-badge">Топ продаж</div>
+                        <div class="product-image-container">
+                            <img src="{{ url_for('static', filename='images/products/mobile-app.jpg') }}" alt="Мобільний додаток" loading="lazy">
+                        </div>
+                        <div class="product-info">
+                            <h3>Мобільний додаток</h3>
+                            <p>Крос-платформовий додаток для iOS та Android.</p>
+                            <div class="product-rating">
+                                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="far fa-star"></i>
+                                <span>12 відгуків</span>
+                            </div>
+                            <div class="product-price">
+                                <span class="price">199$</span>
+                            </div>
+                            <button class="product-btn">Додати в кошик</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <p>&copy; 2025 Prisoner Code. Всі права захищені.</p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>

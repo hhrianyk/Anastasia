@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Prisoner">
+    <meta name="description" content="Корзина покупок Prisoner Code">
+    <meta name="keywords" content="IT, покупки, корзина, замовлення">
+    <meta name="color-scheme" content="light">
+    <title>Prisoner Code | Корзина</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="header__inner">
+                <a href="{{ url_for('index') }}" class="header__logo">
+                    <i class="fas fa-code"></i> Prisoner Code
+                </a>
+                <nav class="nav">
+                    <a class="nav__link" href="{{ url_for('index') }}">
+                        <i class="fas fa-home"></i> Головна
+                    </a>
+                    <a class="nav__link" href="{{ url_for('Products') }}">
+                        <i class="fas fa-shopping-bag"></i> Товари
+                    </a>
+                    <a class="nav__link active" href="{{ url_for('Basket') }}">
+                        <i class="fas fa-shopping-cart"></i> Корзина
+                        <span class="cart-counter">2</span>
+                    </a>
+                    <a class="nav__link" href="{{ url_for('Contacts') }}">
+                        <i class="fas fa-envelope"></i> Контакти
+                    </a>
+                </nav>
+                <div class="header__actions">
+                    <a href="http://t.me/WaltrWh1te" class="btn btn--contact" target="_blank" title="Написати в Telegram">
+                        <i class="fab fa-telegram"></i> Зв'язатися
+                    </a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="basket-section">
+            <div class="container">
+                <h1>Ваша корзина</h1>
+                
+                <div class="basket-items">
+                    <!-- Товар 1 -->
+                    <div class="basket-item">
+                        <div class="item-image">
+                            <img src="{{ url_for('static', filename='Image/magazin.png') }}" alt="Інтернет магазин" width="100">
+                        </div>
+                        <div class="item-details">
+                            <h3>Інтернет магазин</h3>
+                            <p>Готове рішення для вашого онлайн-бізнесу</p>
+                            <div class="item-price">99$</div>
+                        </div>
+                        <div class="item-quantity">
+                            <button class="quantity-btn">-</button>
+                            <span class="quantity">1</span>
+                            <button class="quantity-btn">+</button>
+                        </div>
+                        <div class="item-total">
+                            <span>99$</span>
+                            <button class="remove-btn"><i class="fas fa-trash"></i></button>
+                        </div>
+                    </div>
+                    
+                    <!-- Товар 2 -->
+                    <div class="basket-item">
+                        <div class="item-image">
+                            <img src="{{ url_for('static', filename='Image/telegram-bot.png') }}" alt="Telegram бот" width="100">
+                        </div>
+                        <div class="item-details">
+                            <h3>Telegram бот</h3>
+                            <p>Універсальний бот для автоматизації спільноти</p>
+                            <div class="item-price">79$</div>
+                        </div>
+                        <div class="item-quantity">
+                            <button class="quantity-btn">-</button>
+                            <span class="quantity">1</span>
+                            <button class="quantity-btn">+</button>
+                        </div>
+                        <div class="item-total">
+                            <span>79$</span>
+                            <button class="remove-btn"><i class="fas fa-trash"></i></button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="basket-summary">
+                    <div class="summary-row">
+                        <span>Проміжний підсумок:</span>
+                        <span>178$</span>
+                    </div>
+                    <div class="summary-row">
+                        <span>Доставка:</span>
+                        <span>Безкоштовно</span>
+                    </div>
+                    <div class="summary-row total">
+                        <span>Загалом:</span>
+                        <span>178$</span>
+                    </div>
+                    
+                    <button class="checkout-btn">Оформити замовлення</button>
+                    <a href="{{ url_for('Products') }}" class="continue-shopping">Продовжити покупки</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <p>&copy; 2025 Prisoner Code. Всі права захищені.</p>
+            </div>
+        </div>
+    </footer>
+ 
+</body>
+</html>
